@@ -1,0 +1,16 @@
+.li_item {
+  display: flex;
+  gap: calc(var(--spacing) * 2);
+  padding: 10px;
+  border-radius: var(--radius-md);
+  text-wrap: none;
+  cursor: pointer;
+  transition: filter 0.2s ease-in-out;
+}
+.li_item:hover {
+  filter: brightness(130%);
+}
+.active_item {
+  color: #111617;
+  background-color: #4cadc1;
+}

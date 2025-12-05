@@ -1,0 +1,8 @@
+.div_card {
+  position: relative;
+  margin: auto;
+}
+.glasseffect {
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}

@@ -1,0 +1,9 @@
+.animation {
+  transition: all 0.3s ease-out;
+  position: relative;
+}
+.animation:hover {
+  filter: brightness(130%);
+  cursor: pointer;
+  transform: translateY(-10px);
+}
